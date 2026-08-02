@@ -461,5 +461,5 @@ with tab4:
 
 st.markdown("---")
 st.caption(
-    "Built for Aptura Tech Solutions · Data Science Internship Batch 02 · Week 03 Task"
+    "Built by MINAL SADIQ"
 )
